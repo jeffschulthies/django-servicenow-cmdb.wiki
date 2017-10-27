@@ -6,8 +6,16 @@ If you add a new page to this wiki, please find an appropriate place for it belo
 
 - Introduction
 - Getting Started
- - Installation
- - Configuration
+  - Installation
+  - Configuration
+- Data Model
+  - CMDB
+    - CMDBObjectType
+    - CMDBObjectField
+    - CMDBObject
+    - CMDBObjectValue
+  - Token
+    - ServiceNowToken
 - API
 - Examples
 - Reference
