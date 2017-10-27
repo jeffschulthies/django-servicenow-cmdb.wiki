@@ -2,4 +2,13 @@ Home for documentation for django-servicenow-cmdb wiki!
 
 If you add a new page to this wiki, please find an appropriate place for it below and link it in.
 
-Table of contents
+## **Table of contents**
+
+- Introduction
+- Getting Started
+ - Installation
+ - Configuration
+- API
+- Examples
+- Reference
+- Credits
