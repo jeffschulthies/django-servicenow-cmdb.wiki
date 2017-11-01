@@ -4,7 +4,7 @@ If you add a new page to this wiki, please find an appropriate place for it belo
 
 ## **Table of contents**
 
-- Introduction
+- [Introduction](https://github.com/jeffschulthies/django-servicenow-cmdb/wiki/Introduction)
 - Getting Started
   - Installation
   - [Configuration](https://github.com/jeffschulthies/django-servicenow-cmdb/wiki/Configuration)
