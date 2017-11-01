@@ -7,7 +7,7 @@ If you add a new page to this wiki, please find an appropriate place for it belo
 - Introduction
 - Getting Started
   - Installation
-  - Configuration
+  - [Configuration](https://github.com/jeffschulthies/django-servicenow-cmdb/wiki/Configuration)
 - Data Model
   - CMDB
     - CMDBObjectType
